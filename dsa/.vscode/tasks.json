@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build and Run C++ (ROOT IO)",
+      "type": "shell",
+      "command": "bash",
+      "args": [
+        "-c",
+        "cd \"${fileDirname}\" && g++ -std=c++17 \"${file}\" -o \"${fileBasenameNoExtension}\" && \"./${fileBasenameNoExtension}\" < \"${workspaceFolder}/input.txt\" > \"${workspaceFolder}/output.txt\""
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

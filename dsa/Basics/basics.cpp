@@ -1,6 +1,16 @@
 #include<iostream>
 #include<string>
 using namespace std;
+void add5(int &d){
+  d+=5;
+  cout<<"Value inside function: "<<d;
+}
+void minimum(int a,int b){
+  cout<<(a>b?b:a);
+}
+void maximum(int a,int b){
+  cout<<(a>b?a:b)<<"\n";
+}
 int sum(int a,int b){
   return a+b;
 }
@@ -21,10 +31,10 @@ int main(){
   // cout<<"value of y is "<<y;
 
   //datatype
-  int a=10;
-  long b=123455;
+  // int a=10;
+  // long b=123455;
   long long c=12345678;
-  float d=3.141527;
+  // float d=3.141527;
   double e=1.234567;
   // cout<<"The integer is"<<a<<" and it's size is "<<sizeof(a)<<endl;
   // cout<<"The long is"<<b<<" and it's size is "<<sizeof(b)<<endl;
@@ -111,8 +121,8 @@ int main(){
   // arr[3]=16; //replace the value
 
   //2D array
-  int arr[3][5]; //indexing kaise hota h ? location not assigned or initialized will have garbage values...
-  arr[2][3]=43;
+  // int arr[3][5]; //indexing kaise hota h ? location not assigned or initialized will have garbage values...
+  // arr[2][3]=43;
 
 
   //string
@@ -146,19 +156,40 @@ int main(){
   //function ka naam in built nahi ho skta
   //void function
   // greet();
-  greet1("Prakhar Sinha");
-  cout<<endl<<sum(11,15);
+  // greet1("Prakhar Sinha");
+  // cout<<endl<<sum(11,15)<<endl;
   //maximum and minimum of 2 numbers
+  // int a,b;
+  // cin>>a>>b;
+  // minimum(a,b);
+  // cout<<endl;
+  // maximum(a,b);
   //if there is a return in the fucntion but you don't return anything then the program returns you a garbage value
 
   //pass by reference and value - & add kr do pass by reference k liye
   //pass by value me duplicate ya copy jata h ..
   //pass by reference - deals with original ..arrays passed by reference
+// int d;
+// cin>>d;
+// //pass by value
+// cout<<"value before function\n"<<d;
+// // add5(d);
+// //pass by reference
+// add5(d);
+// cout<<"value after function\n"<<d;
 
 
 
   //Array input and output using looping
-
+int n;
+cin>>n;
+int arr[1000];
+for(int i=0;i<n;i++){
+  cin>>arr[i];
+}
+for(int i=0;i<n;i++){
+  cout<<arr[i];
+}
   return 0;
 
 }
